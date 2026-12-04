@@ -1,23 +1,33 @@
 # 👋 Hi, I'm Brian Lopez
-### CS Master's student (AI focus) @ University of San Francisco | USMC Veteran → Software Engineer
 
----
+**CS Master's student (AI focus) @ University of San Francisco · USMC Veteran → Software Engineer**
+📍 San Francisco Bay Area · 🎯 Seeking Summer 2027 Software Engineering internships
 
 ## 🚀 About Me
-- 🔭 Interning at **PriceDepth**, a real-time pricing platform for alternative assets
-- 🌱 Learning applied AI/ML as part of my M.S. in Computer Science
-- 🛠️ Building **GolfCaddy** and **KnowBite** on the side — full-stack projects tackling real problems (golf club selection, food additive safety)
----
+
+- 🔭 **Platform & DevOps intern at [PriceDepth](https://pricedepth.com)** (Jun 2026 – Aug 2026, part-time during the school year) — a real-time pricing platform for graded collectibles.
+- 🌱 M.S. Computer Science (AI concentration), expected Spring 2028. B.S. Mechanical Engineering, SFSU.
+- 🎖️ Sergeant, U.S. Marine Corps (2011–2018), then construction project engineering before switching to software.
+
+## 🧩 Featured project
+
+**[PantryScan](https://github.com/dabloopy/PantryScan)** — an ingredient-aware recipe agent. Scan a barcode or type what's in your pantry, set your allergies and diet, and get recipes ranked by an LLM — with safety enforced in deterministic code *before and after* the model, so it can never suggest something you're allergic to.
+
+- Java 21 · Spring Boot 3.5 · PostgreSQL + Flyway · Open Food Facts · Spoonacular · Anthropic Java SDK
+- Sealed `Restriction` hierarchy, immutable domain model, hand-written SQL via `JdbcClient`
+- 259 tests (`@WebMvcTest` slices, `@RestClientTest`, Testcontainers), GitHub Actions CI, fully offline demo mode
+- Built with [@jwong59-1](https://github.com/jwong59-1) for CS601
 
 ## 🛠️ Tech Stack & Tools
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Python`, `JavaScript/TypeScript`, `Java`, `SQL` |
-| **Frameworks** | `Node.js`, `FastAPI`, `React` |
-| **Databases** | `PostgreSQL`, `Supabase` |
-| **Tools & DevOps** | `Git`, `Docker`, `GitHub Actions`, `Linux` |
 
----
+| Category | Technologies |
+|---|---|
+| Languages | Java, Python, TypeScript/JavaScript, SQL |
+| Backend | Spring Boot, Node.js, FastAPI, REST API design |
+| Data | PostgreSQL, Flyway, Supabase |
+| AI | Anthropic SDK, LLM agents with code-enforced guardrails, prompt design |
+| Testing & DevOps | JUnit 5, Testcontainers, pytest, Docker, GitHub Actions, Linux |
 
 ## 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/brian-lopez-370ab0102)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brian-lopez-370ab0102)
